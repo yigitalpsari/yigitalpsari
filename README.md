@@ -7,22 +7,40 @@
 
   <br/><br/>
 
-  <!-- ==================== COUNTERS & STATUS ==================== -->
-  <p align="center">
-    <a href="https://github.com/yigitalpsari" style="text-decoration:none;"><img src="https://komarev.com/ghpvc/?username=yigitalpsari&color=ffc80f&style=for-the-badge&label=PROFILE+VIEWS&label_color=0d1117" alt="Profile Views" /></a>
-    <a href="https://github.com/yigitalpsari?tab=followers" style="text-decoration:none;"><img src="https://img.shields.io/github/followers/yigitalpsari?label=FOLLOWERS&style=for-the-badge&color=ffc80f&labelColor=0d1117&logo=github&logoColor=white" alt="Followers" /></a>
-    <img src="https://img.shields.io/badge/STATUS-ACTIVE_VOYAGE-38bdf8?style=for-the-badge&labelColor=0d1117&logo=compass&logoColor=38bdf8" alt="Status" />
-  </p>
+  <!-- ==================== AVATARS & SOCIAL HUB ==================== -->
+  <div>
+    <!-- Left Avatar: 222.png pointing right toward the badges -->
+    <img src="./222.png" width="145" align="left" alt="Yiğit Alp Sarı - Pointing" />
 
-  <!-- ==================== SOCIAL CONNECTIONS ==================== -->
-  <p align="center">
-    <a href="https://linkedin.com/in/YOUR-LINKEDIN-HANDLE" target="_blank" style="text-decoration:none;"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="28" alt="LinkedIn" /></a>
-    <a href="https://github.com/yigitalpsari" target="_blank" style="text-decoration:none;"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" height="28" alt="GitHub" /></a>
-    <a href="https://x.com/YOUR-X-HANDLE" target="_blank" style="text-decoration:none;"><img src="https://img.shields.io/badge/X_Twitter-000000?style=for-the-badge&logo=x&logoColor=white" height="28" alt="X" /></a>
-    <a href="https://instagram.com/YOUR-INSTAGRAM-HANDLE" target="_blank" style="text-decoration:none;"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" height="28" alt="Instagram" /></a>
-    <a href="https://discord.com/users/YOUR-DISCORD-ID" target="_blank" style="text-decoration:none;"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="28" alt="Discord" /></a>
-    <a href="mailto:yigitalpsari@example.com" style="text-decoration:none;"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="28" alt="Gmail" /></a>
-  </p>
+    <!-- Right Avatar: 111.png giving thumbs up -->
+    <img src="./111.png" width="145" align="right" alt="Yiğit Alp Sarı - Thumbs Up" />
+
+    <!-- Center Badges & Social Connections Hub -->
+    <div align="center">
+      <!-- Row 1: Profile Views & Followers & Status -->
+      <p align="center">
+        <a href="https://github.com/yigitalpsari" style="text-decoration:none;"><img src="https://komarev.com/ghpvc/?username=yigitalpsari&color=ffc80f&style=for-the-badge&label=PROFILE+VIEWS&label_color=0d1117" alt="Profile Views" /></a>
+        <a href="https://github.com/yigitalpsari?tab=followers" style="text-decoration:none;"><img src="https://img.shields.io/github/followers/yigitalpsari?label=FOLLOWERS&style=for-the-badge&color=ffc80f&labelColor=0d1117&logo=github&logoColor=white" alt="Followers" /></a>
+        <img src="https://img.shields.io/badge/STATUS-ACTIVE_VOYAGE-38bdf8?style=for-the-badge&labelColor=0d1117&logo=compass&logoColor=38bdf8" alt="Status" />
+      </p>
+
+      <!-- Row 2: Social Connections (LinkedIn, GitHub, X) -->
+      <p align="center">
+        <a href="https://linkedin.com/in/YOUR-LINKEDIN-HANDLE" target="_blank" style="text-decoration:none;"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="28" alt="LinkedIn" /></a>
+        <a href="https://github.com/yigitalpsari" target="_blank" style="text-decoration:none;"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" height="28" alt="GitHub" /></a>
+        <a href="https://x.com/YOUR-X-HANDLE" target="_blank" style="text-decoration:none;"><img src="https://img.shields.io/badge/X_Twitter-000000?style=for-the-badge&logo=x&logoColor=white" height="28" alt="X" /></a>
+      </p>
+
+      <!-- Row 3: Social Connections (Instagram, Discord, Gmail) -->
+      <p align="center">
+        <a href="https://instagram.com/YOUR-INSTAGRAM-HANDLE" target="_blank" style="text-decoration:none;"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" height="28" alt="Instagram" /></a>
+        <a href="https://discord.com/users/YOUR-DISCORD-ID" target="_blank" style="text-decoration:none;"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="28" alt="Discord" /></a>
+        <a href="mailto:yigitalpsari@example.com" style="text-decoration:none;"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="28" alt="Gmail" /></a>
+      </p>
+    </div>
+  </div>
+
+  <br clear="both"/>
 
 </div>
 
@@ -112,7 +130,7 @@ Software developer focused on engineering reliable computational tools and moder
 
 <div align="center">
 
-  <!-- Row 1: Overall Stats & Streak Stats (Both 495x195 ratio, mathematically equal height & width) -->
+  <!-- Row 1: Overall Stats & Streak Stats (Both exact 495x195 ratio, mathematically equal height & width) -->
   <p align="center">
     <img width="49%" src="https://github-readme-stats.vercel.app/api?username=yigitalpsari&show_icons=true&card_width=495&theme=tokyonight&title_color=FFC80F&icon_color=FFC80F&text_color=E6EDF3&bg_color=0D1117&border_color=30363D&hide_border=false" alt="GitHub Stats" />
     <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=yigitalpsari&theme=dark&background=0D1117&border=30363D&stroke=FFC80F&ring=FFC80F&fire=FFC80F&currStreakNum=FFC80F&sideNums=E6EDF3&sideLabels=94A3B8&dates=64748B&hide_border=false" alt="GitHub Streak" />
